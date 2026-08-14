@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playwright Locator Practice</title>
+</head>
+<body>
+
+    <h1>Playwright Locator Practice</h1>
+
+    <hr>
+
+    <!-- getByTitle() -->
+    <h2>Title Locator</h2>
+
+    <a href="https://playwright.dev"
+       title="Playwright Official Website">
+       Visit Playwright
+    </a>
+
+    <br><br>
+
+    <button title="Submit Form">
+        Submit
+    </button>
+
+    <hr>
+
+    <!-- getByTestId() -->
+    <h2>TestId Locator</h2>
+
+    <input
+        type="text"
+        data-testid="username"
+        placeholder="Enter Username">
+
+    <br><br>
+
+    <input
+        type="password"
+        data-testid="password"
+        placeholder="Enter Password">
+
+    <br><br>
+
+    <button data-testid="login-btn">
+        Login
+    </button>
+
+</body>
+</html>

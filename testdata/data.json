@@ -1,0 +1,6 @@
+[
+  ["nill123@gmail.com", "123456", "valid"],
+  ["nill1234@gmail.com", "123456", "invalid"],
+  ["nill1235@gmail.com", "123456", "invalid"],
+  ["", "", "invalid"]
+]
